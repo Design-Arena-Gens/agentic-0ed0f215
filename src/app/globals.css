@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 17 24 39;
+}
+
+.dark {
+  --bg: 17 24 39;
+  --fg: 243 244 246;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+.container-page {
+  @apply mx-auto max-w-5xl px-6 sm:px-8;
+}
+
+.prose h2 {
+  @apply text-2xl font-semibold mt-8 mb-3;
+}
+
+.prose h3 {
+  @apply text-xl font-semibold mt-6 mb-2;
+}
+
+.prose p {
+  @apply leading-7 my-3;
+}
+
+.prose ul {
+  @apply list-disc list-inside space-y-1;
+}
+
+.link {
+  @apply text-brand hover:text-brand-dark underline underline-offset-4 decoration-from-font;
+}
